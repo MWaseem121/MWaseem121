@@ -2,7 +2,7 @@
 **SEO Executive | Python Developer | Fast, SEO-Ready Websites for Agencies**
 I help agencies and growing businesses get found on Google — and I build the fast, well-structured websites that make that possible. My work combines SEO, Python and web development, learned and shared in public.
 ## Featured projects
-- **[Py-Aura](https://github.com/MWaseem121/py-aura-90-days)** ([live app](https://mwaseem121.github.io/py-aura-90-days/)) — a 60-day Python learning platform with a browser-based Python IDE
+- **[Py-Aura](https://github.com/MWaseem121/py-aura-90-days)** ([live app](https://mwaseem121.github.io/py-aura-90-days/)) — a 90-day Python learning platform with a browser-based Python IDE
 - **Mizaan Expense Manager** — bilingual English/Urdu (RTL) personal finance manager
 - **Taskfolio** — local-first task and goal planner
 - **ClinicFlow** — clinic patients, doctors and appointment workflow
